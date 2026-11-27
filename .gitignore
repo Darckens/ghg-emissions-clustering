@@ -3,3 +3,5 @@
 
 # Other files
 *.html
+# Python cache
+__pycache__/
