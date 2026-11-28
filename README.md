@@ -40,11 +40,11 @@ The agro-exporter profile does not appear in a 2-variable clustering. It only em
 
 ```bash
 pip install -r requirements.txt
-python prepare_data.py           # builds data/donnees_nettoyees.csv from the raw sources
+python prepare_data.py           # builds data/cleaned_data.csv from the raw sources
 jupyter notebook notebook.ipynb
 ```
 
-`data/donnees_nettoyees.csv` is already in the repository, so the first step is only needed to rebuild it from the raw files.
+`data/cleaned_data.csv` is already in the repository, so the first step is only needed to rebuild it from the raw files.
 
 ## License
 

@@ -2,7 +2,7 @@
 
 Merges 11 sources (1 OWID base file + 6 OWID sector files + 4 EDGAR 2025 sheets)
 on (country, year, iso_code) and writes the cleaned dataset used by notebook.ipynb
-to data/donnees_nettoyees.csv.
+to data/cleaned_data.csv.
 
 Steps:
     1. Time filter: 2013-2022 (period covered by the EDGAR sector data).
@@ -24,7 +24,7 @@ import pandas as pd
 log = logging.getLogger(__name__)
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
-OUTPUT_CSV = DATA_DIR / "donnees_nettoyees.csv"
+OUTPUT_CSV = DATA_DIR / "cleaned_data.csv"
 
 YEAR_MIN = 2013
 YEAR_MAX = 2022
